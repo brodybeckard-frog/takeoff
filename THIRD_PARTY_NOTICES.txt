@@ -1,0 +1,11 @@
+PDF.js 6.5.438 — Mozilla Foundation — Apache-2.0
+https://mozilla.github.io/pdf.js/
+License: vendor/pdf/LICENSE
+
+Tesseract.js 7.0.0 and Tesseract.js-core 7.0.0 — Apache-2.0
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+License: vendor/ocr/LICENSE.md
+
+English trained data from @tesseract.js-data/eng 1.0.0 (4.0.0_best_int) — Apache-2.0
+https://github.com/naptha/tessdata

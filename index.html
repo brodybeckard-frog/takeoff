@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#11241f"><meta name="description" content="A residential construction takeoff workspace based on the TDC Take-off Template.">
+  <title>The Design Connection Take Off</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="The Design Connection Take Off home"><img class="brand-logo" src="assets/tdc-mark.png" alt=""><span><b>THE DESIGN</b><b>CONNECTION</b><small>TAKE OFF</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="nav" aria-label="Takeoff sections">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-page="project"><span class="nav-icon">▧</span> Project info</button>
+        <button class="nav-item" data-page="plans"><span class="nav-icon">▧</span> Plans & import</button>
+        <button class="nav-item" data-page="measurements"><span class="nav-icon">⌗</span> Key measurements</button>
+        <button class="nav-item" data-page="floor"><span class="nav-icon">▤</span> Floor section</button>
+        <button class="nav-item" data-page="walls"><span class="nav-icon">▥</span> Walls section</button>
+        <button class="nav-item" data-page="roof"><span class="nav-icon">⌂</span> Roof section</button>
+        <button class="nav-item" data-page="doors"><span class="nav-icon">▯</span> Door & window</button>
+        <button class="nav-item" data-page="materials"><span class="nav-icon">▦</span> Material list</button>
+        <button class="nav-item" data-page="totals"><span class="nav-icon">☷</span> Total list</button>
+      </nav>
+      <div id="cloud-account" class="cloud-account"></div><div class="sidebar-bottom"><div class="template-card"><span class="template-icon">XLS</span><div><b>Working from a template</b><small>TDC Take-off · Nov 2026</small></div></div><a class="side-link" href="TDC%20Take-off%20Template%2026.11.13.xlsx" download>↓ Download baseline workbook</a><div class="user-chip"><span class="avatar">AT</span><span><b>Takeoff workspace</b><small>GitHub or browser storage</small></span><span class="dot"></span></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="crumb"><span>Workspace</span><i>/</i><b id="crumb-title">Overview</b></div><div class="top-actions"><span class="save-status"><span class="dot"></span> <span id="save-state">All changes saved</span></span><button class="btn btn-outline" id="export-top">Export input ledger</button><button class="btn btn-primary" id="new-project">＋ New takeoff</button></div></header>
+      <div class="page-wrap"><div id="page-content"></div></div>
+    </main>
+  </div>
+  <dialog id="project-dialog" class="dialog"><form id="project-form" method="dialog"><div class="dialog-head"><div><span class="eyebrow">NEW PROJECT</span><h2>Start a takeoff</h2></div><button type="button" class="icon-btn" id="close-dialog" aria-label="Close">×</button></div><p class="muted">Set up the project cover fields from the Info sheet.</p><div class="form-grid"><label class="full">Project name<input name="name" required placeholder="e.g. Smith Residence"></label><label>Project type<select name="projectType"><option>Rambler</option><option>Two story</option><option>Split level</option><option>Townhome</option><option>Remodel</option><option>Other</option></select></label><label>Foundation type<select name="foundationType"><option>Full Basement (CIP)</option><option>Slab on Grade</option><option>Crawl Space</option><option>Walk-out Basement</option><option>Other</option></select></label><label>Framing type<select name="framingType"><option>Stick Frame</option><option>Wall Panels</option><option>Other</option></select></label><label>Plan revision<input name="revision" placeholder="Date or revision"></label></div><div class="dialog-actions"><button class="btn btn-outline" type="button" id="cancel-dialog">Cancel</button><button class="btn btn-primary" type="submit">Create takeoff</button></div></form></dialog>
+  <div id="toast" role="status" class="toast"></div>
+  <script src="cloud-sync.js"></script>
+  <script src="plan-import.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
